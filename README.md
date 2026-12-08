@@ -4,7 +4,7 @@ Free, open-source AI tools you can run yourself, with what most lists leave out:
 
 Only projects that are still active make the list. Search all of them, with filters, at **[freeairepo.com](https://www.freeairepo.com)**.
 
-_Last updated 2026-12-07._
+_Last updated 2026-12-08._
 
 ## Contents
 
@@ -27,16 +27,16 @@ _Last updated 2026-12-07._
 
 | Repo | What it does | Stars this week |
 |---|---|---:|
-| [orca](https://www.freeairepo.com/repo/stablyai/orca) | Orchestrate multiple AI agents in one interface. | +13,732 |
 | [forma](https://www.freeairepo.com/repo/wrong-nebula/forma) | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling en… | +12,235 |
-| [rea](https://www.freeairepo.com/repo/morluto/rea) | Reverse engineer binaries, applications, and runtime behavior with AI agents. | +6,448 |
-| [ARTEX](https://www.freeairepo.com/repo/BaaRai/ARTEX) | ARTEX - AI autonomous penetration testing system (English translation; upstream: Autumn-2… | +5,702 |
+| [orca](https://www.freeairepo.com/repo/stablyai/orca) | Orchestrate multiple AI agents in one interface. | +11,557 |
 | [FreeHand](https://www.freeairepo.com/repo/microsoft/FreeHand) | Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt,… | +5,610 |
-| [openui](https://www.freeairepo.com/repo/thesysdev/openui) | Build AI agents with structured UI generation and streaming output. | +4,730 |
-| [Claude-BugHunter](https://www.freeairepo.com/repo/elementalsouls/Claude-BugHunter) | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 sla… | +4,711 |
-| [dsh-Go](https://www.freeairepo.com/repo/ccch1mneyyy/dsh-Go) | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | +4,054 |
-| [ECC](https://www.freeairepo.com/repo/affaan-m/ECC) | Optimizes agent performance for AI development and coding. | +3,948 |
-| [agent_skills](https://www.freeairepo.com/repo/janestreet/agent_skills) | Agent skills | +3,928 |
+| [rea](https://www.freeairepo.com/repo/morluto/rea) | Reverse engineer binaries, applications, and runtime behavior with AI agents. | +5,221 |
+| [ARTEX](https://www.freeairepo.com/repo/BaaRai/ARTEX) | ARTEX - AI autonomous penetration testing system (English translation; upstream: Autumn-2… | +4,285 |
+| [openui](https://www.freeairepo.com/repo/thesysdev/openui) | Build AI agents with structured UI generation and streaming output. | +4,257 |
+| [agent_skills](https://www.freeairepo.com/repo/janestreet/agent_skills) | Agent skills | +3,479 |
+| [dsh-Go](https://www.freeairepo.com/repo/ccch1mneyyy/dsh-Go) | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | +3,266 |
+| [Claude-BugHunter](https://www.freeairepo.com/repo/elementalsouls/Claude-BugHunter) | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 sla… | +3,241 |
+| [ECC](https://www.freeairepo.com/repo/affaan-m/ECC) | Optimizes agent performance for AI development and coding. | +3,166 |
 
 ## Free alternatives to paid AI tools
 
@@ -471,7 +471,7 @@ More in [Productivity apps](https://www.freeairepo.com/category/productivity).
 ## How to read the columns
 
 - **Setup**: Easy (a desktop app or one command, about 5 minutes), Medium (Docker or a package, about 30 minutes), Hard (building from source, an hour or more).
-- **Sell what you build?**: Yes, Yes with conditions, Check first or No, from the code license and the license of the model it uses. "(model)" means the model is what limits it. A guide, not legal advice.
+- **Sell what you build?**: Yes, Yes with conditions, Check first or No, from the code license and the license of the model it uses. "(model)" means the model is what limits it. A guide, not legal advice. Why the model matters: [the state of open-source AI licenses](https://www.freeairepo.com/licenses).
 - **Runs on**: what the project says it needs. "–" means it doesn't say.
 
 ## Missing something?
