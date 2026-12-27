@@ -4,7 +4,7 @@ Free, open-source AI tools you can run yourself, with what most lists leave out:
 
 Only projects that are still active make the list. Search all of them, with filters, at **[freeairepo.com](https://www.freeairepo.com)**.
 
-_Last updated 2026-12-26._
+_Last updated 2026-12-27._
 
 ## Contents
 
@@ -27,16 +27,16 @@ _Last updated 2026-12-26._
 
 | Repo | What it does | Stars this week |
 |---|---|---:|
-| [orca](https://www.freeairepo.com/repo/stablyai/orca) | Orchestrate multiple AI agents in one interface. | +15,485 |
-| [mitnc](https://www.freeairepo.com/repo/the-shop/mitnc) | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthr… | +13,256 |
-| [dsh-Go](https://www.freeairepo.com/repo/ccch1mneyyy/dsh-Go) | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | +11,554 |
-| [freefall](https://www.freeairepo.com/repo/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent f… | +7,998 |
+| [orca](https://www.freeairepo.com/repo/stablyai/orca) | Orchestrate multiple AI agents in one interface. | +12,323 |
+| [dsh-Go](https://www.freeairepo.com/repo/ccch1mneyyy/dsh-Go) | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | +9,945 |
 | [NOCA](https://www.freeairepo.com/repo/NVIDIA/NOCA) | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and… | +7,022 |
-| [cinetic](https://www.freeairepo.com/repo/Leonxlnx/cinetic) | Cinematic launch films and motion design from code, directed by your coding agent. | +6,551 |
-| [ui-ux-pro-max-skill](https://www.freeairepo.com/repo/nextlevelbuilder/ui-ux-pro-max-skill) | Generates professional UI/UX design systems using AI. | +6,152 |
-| [reverse-api-engineer](https://www.freeairepo.com/repo/kalil0321/reverse-api-engineer) | The agent that turns websites into APIs! | +5,607 |
-| [rea](https://www.freeairepo.com/repo/morluto/rea) | Reverse engineer binaries, applications, and runtime behavior with AI agents. | +5,560 |
-| [ARTEX](https://www.freeairepo.com/repo/BaaRai/ARTEX) | ARTEX - AI autonomous penetration testing system (English translation; upstream: Autumn-2… | +5,530 |
+| [ui-ux-pro-max-skill](https://www.freeairepo.com/repo/nextlevelbuilder/ui-ux-pro-max-skill) | Generates professional UI/UX design systems using AI. | +5,739 |
+| [mitnc](https://www.freeairepo.com/repo/the-shop/mitnc) | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthr… | +5,623 |
+| [freefall](https://www.freeairepo.com/repo/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent f… | +5,551 |
+| [reverse-api-engineer](https://www.freeairepo.com/repo/kalil0321/reverse-api-engineer) | The agent that turns websites into APIs! | +5,304 |
+| [cinetic](https://www.freeairepo.com/repo/Leonxlnx/cinetic) | Cinematic launch films and motion design from code, directed by your coding agent. | +4,588 |
+| [ARTEX](https://www.freeairepo.com/repo/BaaRai/ARTEX) | ARTEX - AI autonomous penetration testing system (English translation; upstream: Autumn-2… | +4,479 |
+| [rea](https://www.freeairepo.com/repo/morluto/rea) | Reverse engineer binaries, applications, and runtime behavior with AI agents. | +4,434 |
 
 ## Free alternatives to paid AI tools
 
@@ -209,8 +209,8 @@ More in [Coding assistants](https://www.freeairepo.com/category/coding).
 | [localGPT](https://www.freeairepo.com/repo/PromtEngineer/localGPT) | LocalGPT privately indexes and queries documents with AI. | 22k | Hard | Yes | Mac, No GPU |
 | [memvid](https://www.freeairepo.com/repo/memvid/memvid) | Provides persistent, model-agnostic memory for AI agents. | 18k | Hard | Yes | No GPU |
 | [weaviate](https://www.freeairepo.com/repo/weaviate/weaviate) | Weaviate is an open-source vector database that stores both objects and vectors, allowing… | 17k | Easy | Check first | – |
-| [txtai](https://www.freeairepo.com/repo/neuml/txtai) | txtai is an all-in-one AI framework for semantic search and LLM workflows. | 14k | Medium | Yes | No GPU |
 | [LEANN](https://www.freeairepo.com/repo/StarTrail-org/LEANN) | Transform laptop into a powerful RAG system with 97% storage savings. | 14k | Easy | Yes | No GPU |
+| [txtai](https://www.freeairepo.com/repo/neuml/txtai) | txtai is an all-in-one AI framework for semantic search and LLM workflows. | 14k | Medium | Yes | No GPU |
 | [all-in-rag](https://www.freeairepo.com/repo/datawhalechina/all-in-rag) | 🔍大模型应用开发实战一：RAG 技术全栈指南，在线阅读地址：https://datawhalechina.github.io/all-in-rag/ | 14k | – | Check first | – |
 | [FlagEmbedding](https://www.freeairepo.com/repo/FlagOpen/FlagEmbedding) | Build and use retrieval-augmented LLMs for search and information retrieval. | 12k | Medium | Yes | – |
 | [PixelRAG](https://www.freeairepo.com/repo/StarTrail-org/PixelRAG) | Search documents by visual content, not just text. | 11k | Easy | Yes | No GPU |
