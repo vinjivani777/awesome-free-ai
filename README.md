@@ -4,11 +4,10 @@ Free, open-source AI tools you can run yourself, with what most lists leave out:
 
 Only projects that are still active make the list. Search all of them, with filters, at **[freeairepo.com](https://www.freeairepo.com)**.
 
-_Last updated 2026-12-31._
+_Last updated 2027-01-01._
 
 ## Contents
 
-- [Rising this week](#rising-this-week)
 - [Free alternatives to paid AI tools](#free-alternatives-to-paid-ai-tools)
 - [LLMs & chat](#llms--chat)
 - [Agents & automation](#agents--automation)
@@ -22,21 +21,6 @@ _Last updated 2026-12-31._
 - [Inference & serving](#inference--serving)
 - [Dev tools & SDKs](#dev-tools--sdks)
 - [Productivity apps](#productivity-apps)
-
-## Rising this week
-
-| Repo | What it does | Stars this week |
-|---|---|---:|
-| [smooth](https://www.freeairepo.com/repo/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | +1,713 |
-| [dsh-Go](https://www.freeairepo.com/repo/ccch1mneyyy/dsh-Go) | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | +1,252 |
-| [orca](https://www.freeairepo.com/repo/stablyai/orca) | Orchestrate multiple AI agents in one interface. | +931 |
-| [alma](https://www.freeairepo.com/repo/yetone/alma) | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android | +881 |
-| [Horizon](https://www.freeairepo.com/repo/Thysrael/Horizon) | AI-powered news aggregator and briefing generator. | +735 |
-| [reverse-api-engineer](https://www.freeairepo.com/repo/kalil0321/reverse-api-engineer) | The agent that turns websites into APIs! | +638 |
-| [ui-ux-pro-max-skill](https://www.freeairepo.com/repo/nextlevelbuilder/ui-ux-pro-max-skill) | Generates professional UI/UX design systems using AI. | +561 |
-| [sculta](https://www.freeairepo.com/repo/wrong-nebula/sculta) | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling en… | +546 |
-| [Luna-Translator](https://www.freeairepo.com/repo/VUILabsAI/Luna-Translator) | The world's fastest real-time speech-to-speech simultaneous interpreting product & open-s… | +518 |
-| [t3os](https://www.freeairepo.com/repo/pingdotgg/t3os) | An OS for your agents. Pretty sloppy. Early alpha. Be careful. | +478 |
 
 ## Free alternatives to paid AI tools
 
@@ -209,8 +193,8 @@ More in [Coding assistants](https://www.freeairepo.com/category/coding).
 | [localGPT](https://www.freeairepo.com/repo/PromtEngineer/localGPT) | LocalGPT privately indexes and queries documents with AI. | 22k | Hard | Yes | Mac, No GPU |
 | [memvid](https://www.freeairepo.com/repo/memvid/memvid) | Provides persistent, model-agnostic memory for AI agents. | 18k | Hard | Yes | No GPU |
 | [weaviate](https://www.freeairepo.com/repo/weaviate/weaviate) | Weaviate is an open-source vector database that stores both objects and vectors, allowing… | 17k | Easy | Check first | – |
-| [txtai](https://www.freeairepo.com/repo/neuml/txtai) | txtai is an all-in-one AI framework for semantic search and LLM workflows. | 14k | Medium | Yes | No GPU |
 | [LEANN](https://www.freeairepo.com/repo/StarTrail-org/LEANN) | Transform laptop into a powerful RAG system with 97% storage savings. | 14k | Easy | Yes | No GPU |
+| [txtai](https://www.freeairepo.com/repo/neuml/txtai) | txtai is an all-in-one AI framework for semantic search and LLM workflows. | 14k | Medium | Yes | No GPU |
 | [all-in-rag](https://www.freeairepo.com/repo/datawhalechina/all-in-rag) | 🔍大模型应用开发实战一：RAG 技术全栈指南，在线阅读地址：https://datawhalechina.github.io/all-in-rag/ | 14k | – | Check first | – |
 | [FlagEmbedding](https://www.freeairepo.com/repo/FlagOpen/FlagEmbedding) | Build and use retrieval-augmented LLMs for search and information retrieval. | 12k | Medium | Yes | – |
 | [PixelRAG](https://www.freeairepo.com/repo/StarTrail-org/PixelRAG) | Search documents by visual content, not just text. | 11k | Easy | Yes | No GPU |
